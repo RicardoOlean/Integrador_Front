@@ -1,0 +1,32 @@
+.cabecalho{
+ 
+    background: var(--roxo-escuro);
+    width: 100vw;
+    height: 150px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 15px 20px;
+    text-align: center;
+}
+.titulo{
+    color: var(--texto-claro);
+}
+
+.logo{
+    height:100px ;
+    width: auto;
+}
+
+/* 
+#FFE5E5 – vermelho bem claro
+
+#FF9999 – vermelho suave
+
+#FF4D4D – vermelho vivo
+
+#FF0000 – vermelho puro
+
+#B30000 – vermelho escuro
+
+#660000 – vinho profundo */

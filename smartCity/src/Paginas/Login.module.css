@@ -1,0 +1,155 @@
+/* Login.module.css – Smart City 2025 */
+
+.container {
+    min-height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 20px;
+    background: linear-gradient(135deg, #0a1a2f 0%, #0a1a2f 70%, #001a33 100%);
+    position: relative;
+    overflow: hidden;
+}
+
+/* Efeito sutil de grid futurista no fundo (opcional, mas lindo) */
+.container::before {
+    content: '';
+    position: absolute;
+    inset: 0;
+    background-image: 
+        linear-gradient(rgba(0, 229, 255, 0.03) 1px, transparent 1px),
+        linear-gradient(90deg, rgba(0, 229, 255, 0.03) 1px, transparent 1px);
+    background-size: 50px 50px;
+    pointer-events: none;
+}
+
+.formulario {
+    background: var(--smart-card);
+    padding: 50px 45px;
+    border-radius: 20px;
+    width: 100%;
+    max-width: 520px;
+    display: flex;
+    flex-direction: column;
+    gap: 22px;
+    border: 1px solid rgba(0, 229, 255, 0.2);
+    box-shadow: 
+        0 0 40px rgba(0, 229, 255, 0.15),
+        0 10px 30px rgba(0, 0, 0, 0.4);
+    position: relative;
+    backdrop-filter: blur(12px);
+}
+
+.titulo {
+    text-align: center;
+    font-size: 2.2rem;
+    font-weight: 800;
+    background: linear-gradient(90deg, #00e5ff, #a0ff7a);
+    -webkit-background-clip: text;
+    background-clip: text;
+    -webkit-text-fill-color: transparent;
+    margin-bottom: 8px;
+    letter-spacing: -1px;
+}
+
+.subtitulo {
+    text-align: center;
+    color: var(--smart-muted);
+    font-size: 1.05rem;
+    margin-bottom: 10px;
+}
+
+label {
+    color: var(--smart-text);
+    font-weight: 600;
+    font-size: 1.02rem;
+    margin-bottom: 8px;
+}
+
+input {
+    padding: 16px 18px;
+    border-radius: 12px;
+    border: 2px solid var(--smart-border);
+    background: rgba(15, 36, 64, 0.6);
+    color: white;
+    font-size: 1.05rem;
+    transition: all 0.4s ease;
+    backdrop-filter: blur(8px);
+}
+
+input::placeholder {
+    color: #64748b;
+}
+
+input:focus {
+    border-color: var(--smart-primary);
+    background: rgba(15, 36, 64, 0.9);
+    box-shadow: 
+        0 0 0 4px rgba(0, 229, 255, 0.3),
+        0 0 20px rgba(0, 229, 255, 0.2);
+    transform: translateY(-2px);
+}
+
+.inputErro {
+    border-color: var(--smart-error) !important;
+    box-shadow: 0 0 0 4px rgba(255, 82, 82, 0.3) !important;
+    background: rgba(255, 82, 82, 0.1) !important;
+}
+
+.erro {
+    color: var(--smart-error);
+    background: rgba(255, 82, 82, 0.15);
+    padding: 10px 14px;
+    border-radius: 10px;
+    font-size: 0.92rem;
+    font-weight: 500;
+    border-left: 4px solid var(--smart-error);
+}
+
+.botao {
+    margin-top: 20px;
+    padding: 18px;
+    background: var(--smart-primary);
+    color: #0a1a2f;
+    font-weight: 700;
+    font-size: 1.2rem;
+    border: none;
+    border-radius: 14px;
+    cursor: pointer;
+    transition: all 0.4s ease;
+    box-shadow: 0 8px 25px rgba(0, 229, 255, 0.4);
+    position: relative;
+    overflow: hidden;
+}
+
+.botao::after {
+    content: '';
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    width: 0;
+    height: 0;
+    background: rgba(255, 255, 255, 0.3);
+    border-radius: 50%;
+    transform: translate(-50%, -50%);
+    transition: width 0.6s, height 0.6s;
+}
+
+.botao:hover:not(:disabled)::after {
+    width: 300px;
+    height: 300px;
+}
+
+.botao:hover:not(:disabled) {
+    background: var(--smart-accent);
+    color: #0a1a2f;
+    transform: translateY(-4px);
+    box-shadow: 0 15px 40px rgba(160, 255, 122, 0.5);
+}
+
+.botao:disabled {
+    background: #334155;
+    color: #64748b;
+    transform: none;
+    box-shadow: none;
+}
