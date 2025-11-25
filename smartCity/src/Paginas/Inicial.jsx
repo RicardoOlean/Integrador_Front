@@ -1,6 +1,7 @@
 import { Cabecalho } from '../Componentes/Cabecalho';
-import { Outlet } from 'react-router-dom';
+import { Menu } from '../Componentes/Menu';
 import { Rodape } from '../Componentes/Rodape';
+import { Outlet } from 'react-router-dom';
 import estilo from './Inicial.module.css';
 export function Inicial(){
     return(

@@ -1,14 +1,4 @@
 
-.corpo {
-  flex: 1;
-  display: flex;
-  justify-content: center;  
-  align-items: center;   
-  height: 78.5vh;   
-}
-
-
-
 .menuGrid {
   margin: 0 auto;
   display: grid;
@@ -20,19 +10,30 @@
 }
 
 .menuItem {
-  background: var(--roxo-medio); 
-  color: var(--texto-claro);    
-  padding: 50px;
-  text-align: center;
-  text-decoration: none;
-  font-size: 18px;
-  border-radius: 12px;
-  transition: 0.2s;
-  font-weight: 600;
-  display: flex;
   align-items: center;
+  background-image: linear-gradient(144deg, #af40ff, #5b42f3 50%, #00ddeb);
+  border: 0;
+  border-radius: 8px;
+  box-shadow: rgba(151, 65, 252, 0.2) 0 15px 30px -5px;
+  box-sizing: border-box;
+  color: #ffffff;
+  display: flex;
+  font-size: 18px;
   justify-content: center;
+  line-height: 1em;
+  max-width: 100%;
+  min-width: 140px;
+  padding: 3px;
+  text-decoration: none;
+  user-select: none;
+  -webkit-user-select: none;
+  touch-action: manipulation;
+  white-space: nowrap;
+  cursor: pointer;
+  transition: all 0.3s;
+
 }
+
 
 .menuItem:hover,
 .menuItem:focus {

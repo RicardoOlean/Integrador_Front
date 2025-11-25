@@ -1,32 +1,45 @@
-.cabecalho{
- 
-    background: var(--roxo-escuro);
+:root {
+    --smart-primary: #9E4CFF;
+    --smart-accent: #00E597;
+
+    --smart-card: rgba(25, 10, 40, 0.55);
+    --smart-text: #EDE4FF;
+    --smart-muted: #A89BD1;
+    --smart-border: #5F41A1;
+
+    --smart-error: #FF5252;
+}
+
+.cabecalho {
+    background: linear-gradient(90deg, #1e0040, #130024 60%, #1e0040);
+    border-bottom: 2px solid var(--smart-border);
     width: 100vw;
     height: 150px;
+
     display: flex;
     justify-content: center;
     align-items: center;
     padding: 15px 20px;
     text-align: center;
-}
-.titulo{
-    color: var(--texto-claro);
+
+    box-shadow: 0 0 25px rgba(158, 76, 255, 0.4),
+                inset 0 0 20px rgba(0, 229, 151, 0.2);
 }
 
-.logo{
-    height:100px ;
+.cabecalho .titulo {
+    font-size: 2.2rem;
+    font-weight: 800;
+
+    background: linear-gradient(90deg, var(--smart-primary), var(--smart-accent));
+    -webkit-background-clip: text;
+    background-clip: text;
+    -webkit-text-fill-color: transparent;
+
+    letter-spacing: -1px;
+}
+
+.logo {
+    height: 100px;
     width: auto;
+    filter: drop-shadow(0 0 12px rgba(158, 76, 255, 0.6));
 }
-
-/* 
-#FFE5E5 – vermelho bem claro
-
-#FF9999 – vermelho suave
-
-#FF4D4D – vermelho vivo
-
-#FF0000 – vermelho puro
-
-#B30000 – vermelho escuro
-
-#660000 – vinho profundo */

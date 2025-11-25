@@ -8,16 +8,12 @@ const schemaLogin = z.object({
     nome: z.string()
         .trim()
         .min(3, "O nome deve ter pelo menos 3 caracteres")
-        .max(50, "O nome deve ter no máximo 10 caracteres")
-        .regex(/^[a-zA-ZÀ-ú\s]+$/, "Apenas letras e espaços são permitidos")
-        .refine((val) => val.trim().split(/\s+/).length >= 2, {
-        }),
+        .max(6, "O nome deve ter no máximo 6 caracteres"),
 
     senha: z.string()
-        .min(6, "A senha deve ter pelo menos 6 caracteres")
-        .max(20, "A senha deve ter no máximo 20 caracteres")
-        .regex(/^(?=.*[a-z])(?=.*[A-Z])(?=.*\d)/, 
-        ),
+        .min(1, "A senha deve ter pelo menos 6 caracteres")
+        .max(5, "A senha deve ter no máximo 20 caracteres")
+        
 });
 
 export function Login() {
@@ -29,10 +25,10 @@ export function Login() {
         formState: { errors, isSubmitting },
     } = useForm({
         resolver: zodResolver(schemaLogin),
-        mode: "onChange", // valida enquanto digita (melhor UX)
+        mode: "onChange", 
     });
 
-    // Função executada ao enviar o formulário
+
     function enviarDados(data) {
         console.log("Login realizado com sucesso!", data);
    
@@ -52,7 +48,7 @@ export function Login() {
                 <h2 className={estilo.subtitulo}>Preencha seus dados para entrar:</h2>
 
                 {/* Campo Nome */}
-                <label htmlFor="nome">Nome completo:</label>
+                <label htmlFor="nome">Nome:</label>
                 <input
                     id="nome"
                     type="text"
@@ -70,7 +66,6 @@ export function Login() {
                     id="senha"
                     type="password"
                     placeholder="Digite sua senha "
-                    autoComplete="current-password"
                     {...register("senha")}
                     className={errors.senha ? estilo.inputErro : ""}
                 />
